@@ -1,0 +1,1127 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.26200 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/"
+    found: "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\\u041f\u0435\u0442\u0440\\\\.trae\\\\sdks\\\\workspaces\\\\7f264e69\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\\u041f\u0435\u0442\u0440\\\\.trae\\\\sdks\\\\versions\\\\node\\\\current"
+        - "C:\\Program Files\\PowerShell\\7"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\sdks\\workspaces\\7f264e69\\versions\\node\\current"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\System32"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\Desktop\\UWUCode\\build\\bin\\Release\\UwUCode_Final\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Roaming\\npm"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2025.3.1\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\extensions\\ms-python.debugpy-2025.18.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      ╨Т╨╡╤А╤Б╨╕╤П MSBuild 17.14.23+b0019275e ╨┤╨╗╤П .NET Framework
+      ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 12.01.2026 21:23:01.
+      
+      ╨Я╤А╨╛╨╡╨║╤В "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\AxArenda\\AxSystem\\client_app\\build\\CMakeFiles\\4.2.1\\CompilerIdC\\CompilerIdC.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+      PrepareForBuild:
+        ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Debug\\".
+        ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
+        ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Debug\\CompilerIdC.tlog\\".
+      InitializeBuildStatus:
+        ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "Debug\\CompilerIdC.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+        ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+      VcpkgTripletSelection:
+        Using triplet "x64-windows" from "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\installed\\x64-windows\\"
+        Using normalized configuration "Release"
+      ClCompile:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /I"C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\installed\\x64-windows\\include" /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO /LIBPATH:"C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\installed\\x64-windows\\lib" /LIBPATH:"C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\installed\\x64-windows\\lib\\manual-link" kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\installed\\x64-windows\\lib\\*.lib" /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\AxArenda\\AxSystem\\client_app\\build\\CMakeFiles\\4.2.1\\CompilerIdC\\CompilerIdC.exe
+      AppLocalFromInstalled:
+        pwsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\AxArenda\\AxSystem\\client_app\\build\\CMakeFiles\\4.2.1\\CompilerIdC\\CompilerIdC.exe" "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\installed\\x64-windows\\bin" "Debug\\CompilerIdC.tlog\\CompilerIdC.write.1u.tlog" "Debug\\vcpkg.applocal.log"
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        ╨д╨░╨╣╨╗ "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+        ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate".
+      ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\AxArenda\\AxSystem\\client_app\\build\\CMakeFiles\\4.2.1\\CompilerIdC\\CompilerIdC.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+      
+      ╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
+          ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
+          ╨Ю╤И╨╕╨▒╨╛╨║: 0
+      
+      ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:03.23
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        C:/Users/Петр/Desktop/AxArenda/AxSystem/client_app/build/CMakeFiles/4.2.1/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/workspaces/7f264e69/versions/node/current/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/versions/node/current/"
+      - "C:/Program Files/PowerShell/7/"
+      - "C:/Windows/System32/"
+      - "C:/cmake-4.2.1-windows-x86_64/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/Desktop/UWUCode/build/bin/Release/UwUCode_Final/bin/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Roaming/npm/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.lmstudio/bin/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2025.3.1/bin/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\\u041f\u0435\u0442\u0440\\\\.trae\\\\sdks\\\\workspaces\\\\7f264e69\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\\u041f\u0435\u0442\u0440\\\\.trae\\\\sdks\\\\versions\\\\node\\\\current"
+        - "C:\\Program Files\\PowerShell\\7"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\sdks\\workspaces\\7f264e69\\versions\\node\\current"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\System32"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\Desktop\\UWUCode\\build\\bin\\Release\\UwUCode_Final\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Roaming\\npm"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2025.3.1\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\extensions\\ms-python.debugpy-2025.18.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/workspaces/7f264e69/versions/node/current/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/versions/node/current/"
+      - "C:/Program Files/PowerShell/7/"
+      - "C:/Windows/System32/"
+      - "C:/cmake-4.2.1-windows-x86_64/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/Desktop/UWUCode/build/bin/Release/UwUCode_Final/bin/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Roaming/npm/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.lmstudio/bin/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2025.3.1/bin/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/workspaces/7f264e69/versions/node/current/lld-link.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/workspaces/7f264e69/versions/node/current/lld-link.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/workspaces/7f264e69/versions/node/current/lld-link"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/versions/node/current/lld-link.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/versions/node/current/lld-link.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/versions/node/current/lld-link"
+      - "C:/Program Files/PowerShell/7/lld-link.com"
+      - "C:/Program Files/PowerShell/7/lld-link.exe"
+      - "C:/Program Files/PowerShell/7/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/cmake-4.2.1-windows-x86_64/bin/lld-link.com"
+      - "C:/cmake-4.2.1-windows-x86_64/bin/lld-link.exe"
+      - "C:/cmake-4.2.1-windows-x86_64/bin/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/nodejs/lld-link.com"
+      - "C:/Program Files/nodejs/lld-link.exe"
+      - "C:/Program Files/nodejs/lld-link"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/Scripts/lld-link.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/Scripts/lld-link.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/Scripts/lld-link"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/lld-link.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/lld-link.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/lld-link"
+      - "C:/Users/\u041f\u0435\u0442\u0440/Desktop/UWUCode/build/bin/Release/UwUCode_Final/bin/lld-link.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/Desktop/UWUCode/build/bin/Release/UwUCode_Final/bin/lld-link.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/Desktop/UWUCode/build/bin/Release/UwUCode_Final/bin/lld-link"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Roaming/npm/lld-link"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.lmstudio/bin/lld-link.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.lmstudio/bin/lld-link.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.lmstudio/bin/lld-link"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2025.3.1/bin/lld-link.com"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2025.3.1/bin/lld-link.exe"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2025.3.1/bin/lld-link"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/lld-link.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/lld-link.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\\u041f\u0435\u0442\u0440\\\\.trae\\\\sdks\\\\workspaces\\\\7f264e69\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\\u041f\u0435\u0442\u0440\\\\.trae\\\\sdks\\\\versions\\\\node\\\\current"
+        - "C:\\Program Files\\PowerShell\\7"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\sdks\\workspaces\\7f264e69\\versions\\node\\current"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\System32"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\Desktop\\UWUCode\\build\\bin\\Release\\UwUCode_Final\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Roaming\\npm"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2025.3.1\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\extensions\\ms-python.debugpy-2025.18.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/workspaces/7f264e69/versions/node/current/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/versions/node/current/"
+      - "C:/Program Files/PowerShell/7/"
+      - "C:/Windows/System32/"
+      - "C:/cmake-4.2.1-windows-x86_64/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/Desktop/UWUCode/build/bin/Release/UwUCode_Final/bin/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Roaming/npm/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.lmstudio/bin/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2025.3.1/bin/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\\u041f\u0435\u0442\u0440\\\\.trae\\\\sdks\\\\workspaces\\\\7f264e69\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\\u041f\u0435\u0442\u0440\\\\.trae\\\\sdks\\\\versions\\\\node\\\\current"
+        - "C:\\Program Files\\PowerShell\\7"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\sdks\\workspaces\\7f264e69\\versions\\node\\current"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\System32"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\Desktop\\UWUCode\\build\\bin\\Release\\UwUCode_Final\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Roaming\\npm"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2025.3.1\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\extensions\\ms-python.debugpy-2025.18.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mt"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/workspaces/7f264e69/versions/node/current/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/versions/node/current/"
+      - "C:/Program Files/PowerShell/7/"
+      - "C:/Windows/System32/"
+      - "C:/cmake-4.2.1-windows-x86_64/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/Desktop/UWUCode/build/bin/Release/UwUCode_Final/bin/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Roaming/npm/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.lmstudio/bin/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2025.3.1/bin/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/workspaces/7f264e69/versions/node/current/mt.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/workspaces/7f264e69/versions/node/current/mt.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/workspaces/7f264e69/versions/node/current/mt"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/versions/node/current/mt.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/versions/node/current/mt.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/versions/node/current/mt"
+      - "C:/Program Files/PowerShell/7/mt.com"
+      - "C:/Program Files/PowerShell/7/mt.exe"
+      - "C:/Program Files/PowerShell/7/mt"
+      - "C:/Windows/System32/mt.com"
+      - "C:/Windows/System32/mt.exe"
+      - "C:/Windows/System32/mt"
+      - "C:/cmake-4.2.1-windows-x86_64/bin/mt.com"
+      - "C:/cmake-4.2.1-windows-x86_64/bin/mt.exe"
+      - "C:/cmake-4.2.1-windows-x86_64/bin/mt"
+      - "C:/Program Files/Git/cmd/mt.com"
+      - "C:/Program Files/Git/cmd/mt.exe"
+      - "C:/Program Files/Git/cmd/mt"
+      - "C:/Program Files/nodejs/mt.com"
+      - "C:/Program Files/nodejs/mt.exe"
+      - "C:/Program Files/nodejs/mt"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/Scripts/mt.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/Scripts/mt.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/Scripts/mt"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/mt.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/mt.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/mt"
+      - "C:/Users/\u041f\u0435\u0442\u0440/Desktop/UWUCode/build/bin/Release/UwUCode_Final/bin/mt.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/Desktop/UWUCode/build/bin/Release/UwUCode_Final/bin/mt.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/Desktop/UWUCode/build/bin/Release/UwUCode_Final/bin/mt"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Roaming/npm/mt.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Roaming/npm/mt.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Roaming/npm/mt"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.lmstudio/bin/mt.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.lmstudio/bin/mt.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.lmstudio/bin/mt"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2025.3.1/bin/mt.com"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2025.3.1/bin/mt.exe"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2025.3.1/bin/mt"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/mt.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/mt.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/mt"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\\u041f\u0435\u0442\u0440\\\\.trae\\\\sdks\\\\workspaces\\\\7f264e69\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\\u041f\u0435\u0442\u0440\\\\.trae\\\\sdks\\\\versions\\\\node\\\\current"
+        - "C:\\Program Files\\PowerShell\\7"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\sdks\\workspaces\\7f264e69\\versions\\node\\current"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\System32"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\Desktop\\UWUCode\\build\\bin\\Release\\UwUCode_Final\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Roaming\\npm"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2025.3.1\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\extensions\\ms-python.debugpy-2025.18.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lib"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/workspaces/7f264e69/versions/node/current/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/versions/node/current/"
+      - "C:/Program Files/PowerShell/7/"
+      - "C:/Windows/System32/"
+      - "C:/cmake-4.2.1-windows-x86_64/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/Desktop/UWUCode/build/bin/Release/UwUCode_Final/bin/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Roaming/npm/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.lmstudio/bin/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2025.3.1/bin/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lib.com"
+    found: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lib.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\\u041f\u0435\u0442\u0440\\\\.trae\\\\sdks\\\\workspaces\\\\7f264e69\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\\u041f\u0435\u0442\u0440\\\\.trae\\\\sdks\\\\versions\\\\node\\\\current"
+        - "C:\\Program Files\\PowerShell\\7"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\sdks\\workspaces\\7f264e69\\versions\\node\\current"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\System32"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\Desktop\\UWUCode\\build\\bin\\Release\\UwUCode_Final\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Roaming\\npm"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2025.3.1\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\extensions\\ms-python.debugpy-2025.18.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/"
+    found: "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\\u041f\u0435\u0442\u0440\\\\.trae\\\\sdks\\\\workspaces\\\\7f264e69\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\\u041f\u0435\u0442\u0440\\\\.trae\\\\sdks\\\\versions\\\\node\\\\current"
+        - "C:\\Program Files\\PowerShell\\7"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\sdks\\workspaces\\7f264e69\\versions\\node\\current"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\System32"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\Desktop\\UWUCode\\build\\bin\\Release\\UwUCode_Final\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Roaming\\npm"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2025.3.1\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\extensions\\ms-python.debugpy-2025.18.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      ╨Т╨╡╤А╤Б╨╕╤П MSBuild 17.14.23+b0019275e ╨┤╨╗╤П .NET Framework
+      ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 12.01.2026 21:23:05.
+      
+      ╨Я╤А╨╛╨╡╨║╤В "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\AxArenda\\AxSystem\\client_app\\build\\CMakeFiles\\4.2.1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+      PrepareForBuild:
+        ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Debug\\".
+        ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
+        ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Debug\\CompilerIdCXX.tlog\\".
+      InitializeBuildStatus:
+        ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+        ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+      VcpkgTripletSelection:
+        Using triplet "x64-windows" from "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\installed\\x64-windows\\"
+        Using normalized configuration "Release"
+      ClCompile:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /I"C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\installed\\x64-windows\\include" /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO /LIBPATH:"C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\installed\\x64-windows\\lib" /LIBPATH:"C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\installed\\x64-windows\\lib\\manual-link" kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\installed\\x64-windows\\lib\\*.lib" /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\AxArenda\\AxSystem\\client_app\\build\\CMakeFiles\\4.2.1\\CompilerIdCXX\\CompilerIdCXX.exe
+      AppLocalFromInstalled:
+        pwsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\AxArenda\\AxSystem\\client_app\\build\\CMakeFiles\\4.2.1\\CompilerIdCXX\\CompilerIdCXX.exe" "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\installed\\x64-windows\\bin" "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.write.1u.tlog" "Debug\\vcpkg.applocal.log"
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        ╨д╨░╨╣╨╗ "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+        ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate".
+      ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\AxArenda\\AxSystem\\client_app\\build\\CMakeFiles\\4.2.1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+      
+      ╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
+          ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
+          ╨Ю╤И╨╕╨▒╨╛╨║: 0
+      
+      ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:03.24
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/Users/Петр/Desktop/AxArenda/AxSystem/client_app/build/CMakeFiles/4.2.1/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/workspaces/7f264e69/versions/node/current/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/versions/node/current/"
+      - "C:/Program Files/PowerShell/7/"
+      - "C:/Windows/System32/"
+      - "C:/cmake-4.2.1-windows-x86_64/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/Desktop/UWUCode/build/bin/Release/UwUCode_Final/bin/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Roaming/npm/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.lmstudio/bin/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2025.3.1/bin/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/workspaces/7f264e69/versions/node/current/lld-link.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/workspaces/7f264e69/versions/node/current/lld-link.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/workspaces/7f264e69/versions/node/current/lld-link"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/versions/node/current/lld-link.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/versions/node/current/lld-link.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/versions/node/current/lld-link"
+      - "C:/Program Files/PowerShell/7/lld-link.com"
+      - "C:/Program Files/PowerShell/7/lld-link.exe"
+      - "C:/Program Files/PowerShell/7/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/cmake-4.2.1-windows-x86_64/bin/lld-link.com"
+      - "C:/cmake-4.2.1-windows-x86_64/bin/lld-link.exe"
+      - "C:/cmake-4.2.1-windows-x86_64/bin/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/nodejs/lld-link.com"
+      - "C:/Program Files/nodejs/lld-link.exe"
+      - "C:/Program Files/nodejs/lld-link"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/Scripts/lld-link.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/Scripts/lld-link.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/Scripts/lld-link"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/lld-link.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/lld-link.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/lld-link"
+      - "C:/Users/\u041f\u0435\u0442\u0440/Desktop/UWUCode/build/bin/Release/UwUCode_Final/bin/lld-link.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/Desktop/UWUCode/build/bin/Release/UwUCode_Final/bin/lld-link.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/Desktop/UWUCode/build/bin/Release/UwUCode_Final/bin/lld-link"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Roaming/npm/lld-link"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.lmstudio/bin/lld-link.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.lmstudio/bin/lld-link.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.lmstudio/bin/lld-link"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2025.3.1/bin/lld-link.com"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2025.3.1/bin/lld-link.exe"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2025.3.1/bin/lld-link"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/lld-link.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/lld-link.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\\u041f\u0435\u0442\u0440\\\\.trae\\\\sdks\\\\workspaces\\\\7f264e69\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\\u041f\u0435\u0442\u0440\\\\.trae\\\\sdks\\\\versions\\\\node\\\\current"
+        - "C:\\Program Files\\PowerShell\\7"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\sdks\\workspaces\\7f264e69\\versions\\node\\current"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\System32"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\Desktop\\UWUCode\\build\\bin\\Release\\UwUCode_Final\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Roaming\\npm"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2025.3.1\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\extensions\\ms-python.debugpy-2025.18.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/Platform/Windows-MSVC.cmake:580 (enable_language)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/Platform/Windows-MSVC.cmake:553 (__windows_compiler_msvc_enable_rc)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/Platform/Windows-MSVC-C.cmake:5 (__windows_compiler_msvc)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeCInformation.cmake:48 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rc"
+    candidate_directories:
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/workspaces/7f264e69/versions/node/current/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/versions/node/current/"
+      - "C:/Program Files/PowerShell/7/"
+      - "C:/Windows/System32/"
+      - "C:/cmake-4.2.1-windows-x86_64/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/Desktop/UWUCode/build/bin/Release/UwUCode_Final/bin/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Roaming/npm/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.lmstudio/bin/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2025.3.1/bin/"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/cmake-4.2.1-windows-x86_64/bin/"
+      - "C:/cmake-4.2.1-windows-x86_64/sbin/"
+      - "C:/cmake-4.2.1-windows-x86_64/"
+      - "C:/Program Files (x86)/AxClient/bin/"
+      - "C:/Program Files (x86)/AxClient/sbin/"
+      - "C:/Program Files (x86)/AxClient/"
+    searched_directories:
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/workspaces/7f264e69/versions/node/current/rc.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/workspaces/7f264e69/versions/node/current/rc.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/workspaces/7f264e69/versions/node/current/rc"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/versions/node/current/rc.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/versions/node/current/rc.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/sdks/versions/node/current/rc"
+      - "C:/Program Files/PowerShell/7/rc.com"
+      - "C:/Program Files/PowerShell/7/rc.exe"
+      - "C:/Program Files/PowerShell/7/rc"
+      - "C:/Windows/System32/rc.com"
+      - "C:/Windows/System32/rc.exe"
+      - "C:/Windows/System32/rc"
+      - "C:/cmake-4.2.1-windows-x86_64/bin/rc.com"
+      - "C:/cmake-4.2.1-windows-x86_64/bin/rc.exe"
+      - "C:/cmake-4.2.1-windows-x86_64/bin/rc"
+      - "C:/Program Files/Git/cmd/rc.com"
+      - "C:/Program Files/Git/cmd/rc.exe"
+      - "C:/Program Files/Git/cmd/rc"
+      - "C:/Program Files/nodejs/rc.com"
+      - "C:/Program Files/nodejs/rc.exe"
+      - "C:/Program Files/nodejs/rc"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/Scripts/rc.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/Scripts/rc.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/Scripts/rc"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/rc.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/rc.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Local/Programs/Python/Python310/rc"
+      - "C:/Users/\u041f\u0435\u0442\u0440/Desktop/UWUCode/build/bin/Release/UwUCode_Final/bin/rc.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/Desktop/UWUCode/build/bin/Release/UwUCode_Final/bin/rc.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/Desktop/UWUCode/build/bin/Release/UwUCode_Final/bin/rc"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Roaming/npm/rc.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Roaming/npm/rc.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/AppData/Roaming/npm/rc"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.lmstudio/bin/rc.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.lmstudio/bin/rc.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.lmstudio/bin/rc"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2025.3.1/bin/rc.com"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2025.3.1/bin/rc.exe"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2025.3.1/bin/rc"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/rc.com"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/rc.exe"
+      - "C:/Users/\u041f\u0435\u0442\u0440/.trae/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/rc"
+      - "C:/Program Files/bin/rc.com"
+      - "C:/Program Files/bin/rc.exe"
+      - "C:/Program Files/bin/rc"
+      - "C:/Program Files/sbin/rc.com"
+      - "C:/Program Files/sbin/rc.exe"
+      - "C:/Program Files/sbin/rc"
+      - "C:/Program Files/rc.com"
+      - "C:/Program Files/rc.exe"
+      - "C:/Program Files/rc"
+      - "C:/Program Files (x86)/bin/rc.com"
+      - "C:/Program Files (x86)/bin/rc.exe"
+      - "C:/Program Files (x86)/bin/rc"
+      - "C:/Program Files (x86)/sbin/rc.com"
+      - "C:/Program Files (x86)/sbin/rc.exe"
+      - "C:/Program Files (x86)/sbin/rc"
+      - "C:/Program Files (x86)/rc.com"
+      - "C:/Program Files (x86)/rc.exe"
+      - "C:/Program Files (x86)/rc"
+      - "C:/cmake-4.2.1-windows-x86_64/bin/rc.com"
+      - "C:/cmake-4.2.1-windows-x86_64/bin/rc.exe"
+      - "C:/cmake-4.2.1-windows-x86_64/bin/rc"
+      - "C:/cmake-4.2.1-windows-x86_64/sbin/rc.com"
+      - "C:/cmake-4.2.1-windows-x86_64/sbin/rc.exe"
+      - "C:/cmake-4.2.1-windows-x86_64/sbin/rc"
+      - "C:/cmake-4.2.1-windows-x86_64/rc.com"
+      - "C:/cmake-4.2.1-windows-x86_64/rc.exe"
+      - "C:/cmake-4.2.1-windows-x86_64/rc"
+      - "C:/Program Files (x86)/AxClient/bin/rc.com"
+      - "C:/Program Files (x86)/AxClient/bin/rc.exe"
+      - "C:/Program Files (x86)/AxClient/bin/rc"
+      - "C:/Program Files (x86)/AxClient/sbin/rc.com"
+      - "C:/Program Files (x86)/AxClient/sbin/rc.exe"
+      - "C:/Program Files (x86)/AxClient/sbin/rc"
+      - "C:/Program Files (x86)/AxClient/rc.com"
+      - "C:/Program Files (x86)/AxClient/rc.exe"
+      - "C:/Program Files (x86)/AxClient/rc"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\\u041f\u0435\u0442\u0440\\\\.trae\\\\sdks\\\\workspaces\\\\7f264e69\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\\u041f\u0435\u0442\u0440\\\\.trae\\\\sdks\\\\versions\\\\node\\\\current"
+        - "C:\\Program Files\\PowerShell\\7"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\sdks\\workspaces\\7f264e69\\versions\\node\\current"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\System32"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\cmake-4.2.1-windows-x86_64\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\Desktop\\UWUCode\\build\\bin\\Release\\UwUCode_Final\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\AppData\\Roaming\\npm"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2025.3.1\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "C:\\Users\\\u041f\u0435\u0442\u0440\\.lmstudio\\bin"
+        - "c:\\Users\\\u041f\u0435\u0442\u0440\\.trae\\extensions\\ms-python.debugpy-2025.18.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/AxClient"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/cmake-4.2.1-windows-x86_64"
+        - "C:/Program Files (x86)/AxClient"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/Users/\u041f\u0435\u0442\u0440/Desktop/AxArenda/AxSystem/client_app/build/CMakeFiles/CMakeScratch/TryCompile-ybqjg2"
+      binary: "C:/Users/\u041f\u0435\u0442\u0440/Desktop/AxArenda/AxSystem/client_app/build/CMakeFiles/CMakeScratch/TryCompile-ybqjg2"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Петр/Desktop/AxArenda/AxSystem/client_app/build/CMakeFiles/CMakeScratch/TryCompile-ybqjg2'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_33c25.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        ╨Т╨╡╤А╤Б╨╕╤П MSBuild 17.14.23+b0019275e ╨┤╨╗╤П .NET Framework
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 12.01.2026 21:23:08.
+        
+        ╨Я╤А╨╛╨╡╨║╤В "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\AxArenda\\AxSystem\\client_app\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ybqjg2\\cmTC_33c25.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        PrepareForBuild:
+          ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\AxArenda\\AxSystem\\client_app\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ybqjg2\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_33c25.dir\\Debug\\cmTC_33c25.tlog\\".
+        InitializeBuildStatus:
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_33c25.dir\\Debug\\cmTC_33c25.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_33c25.dir\\Debug\\cmTC_33c25.tlog\\unsuccessfulbuild".
+        VcpkgTripletSelection:
+          Using triplet "x64-windows" from "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\installed\\x64-windows\\"
+          Using normalized configuration "Debug"
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /I"C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_33c25.dir\\Debug\\\\" /Fd"cmTC_33c25.dir\\Debug\\vc143.pdb" /external:W3 /TC /errorReport:queue "C:\\cmake-4.2.1-windows-x86_64\\share\\cmake-4.2\\Modules\\CMakeCCompilerABI.c"
+          ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.44.35222 ╨┤╨╗╤П x64
+          (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
+          cl /c /I"C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_33c25.dir\\Debug\\\\" /Fd"cmTC_33c25.dir\\Debug\\vc143.pdb" /external:W3 /TC /errorReport:queue "C:\\cmake-4.2.1-windows-x86_64\\share\\cmake-4.2\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\AxArenda\\AxSystem\\client_app\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ybqjg2\\Debug\\cmTC_33c25.exe" /INCREMENTAL /ILK:"cmTC_33c25.dir\\Debug\\cmTC_33c25.ilk" /NOLOGO /LIBPATH:"C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\installed\\x64-windows\\debug\\lib" /LIBPATH:"C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\installed\\x64-windows\\debug\\lib\\manual-link" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\installed\\x64-windows\\debug\\lib\\*.lib" /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/╨Я╨╡╤В╤А/Desktop/AxArenda/AxSystem/client_app/build/CMakeFiles/CMakeScratch/TryCompile-ybqjg2/Debug/cmTC_33c25.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/╨Я╨╡╤В╤А/Desktop/AxArenda/AxSystem/client_app/build/CMakeFiles/CMakeScratch/TryCompile-ybqjg2/Debug/cmTC_33c25.lib" /MACHINE:X64  /machine:x64 cmTC_33c25.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_33c25.vcxproj -> C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\AxArenda\\AxSystem\\client_app\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ybqjg2\\Debug\\cmTC_33c25.exe
+        AppLocalFromInstalled:
+          pwsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\AxArenda\\AxSystem\\client_app\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ybqjg2\\Debug\\cmTC_33c25.exe" "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\installed\\x64-windows\\debug\\bin" "cmTC_33c25.dir\\Debug\\cmTC_33c25.tlog\\cmTC_33c25.write.1u.tlog" "cmTC_33c25.dir\\Debug\\vcpkg.applocal.log"
+        FinalizeBuildStatus:
+          ╨д╨░╨╣╨╗ "cmTC_33c25.dir\\Debug\\cmTC_33c25.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_33c25.dir\\Debug\\cmTC_33c25.tlog\\cmTC_33c25.lastbuildstate".
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\AxArenda\\AxSystem\\client_app\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ybqjg2\\cmTC_33c25.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        
+        ╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
+            ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
+            ╨Ю╤И╨╕╨▒╨╛╨║: 0
+        
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:03.23
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'C': C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.44.35222.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/Users/\u041f\u0435\u0442\u0440/Desktop/AxArenda/AxSystem/client_app/build/CMakeFiles/CMakeScratch/TryCompile-l0om8s"
+      binary: "C:/Users/\u041f\u0435\u0442\u0440/Desktop/AxArenda/AxSystem/client_app/build/CMakeFiles/CMakeScratch/TryCompile-l0om8s"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Петр/Desktop/AxArenda/AxSystem/client_app/build/CMakeFiles/CMakeScratch/TryCompile-l0om8s'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_a20de.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        ╨Т╨╡╤А╤Б╨╕╤П MSBuild 17.14.23+b0019275e ╨┤╨╗╤П .NET Framework
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 12.01.2026 21:23:12.
+        
+        ╨Я╤А╨╛╨╡╨║╤В "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\AxArenda\\AxSystem\\client_app\\build\\CMakeFiles\\CMakeScratch\\TryCompile-l0om8s\\cmTC_a20de.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        PrepareForBuild:
+          ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\AxArenda\\AxSystem\\client_app\\build\\CMakeFiles\\CMakeScratch\\TryCompile-l0om8s\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_a20de.dir\\Debug\\cmTC_a20de.tlog\\".
+        InitializeBuildStatus:
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_a20de.dir\\Debug\\cmTC_a20de.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_a20de.dir\\Debug\\cmTC_a20de.tlog\\unsuccessfulbuild".
+        VcpkgTripletSelection:
+          Using triplet "x64-windows" from "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\installed\\x64-windows\\"
+          Using normalized configuration "Debug"
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /I"C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_a20de.dir\\Debug\\\\" /Fd"cmTC_a20de.dir\\Debug\\vc143.pdb" /external:W3 /TP /errorReport:queue "C:\\cmake-4.2.1-windows-x86_64\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp"
+          ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.44.35222 ╨┤╨╗╤П x64
+          (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
+          cl /c /I"C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_a20de.dir\\Debug\\\\" /Fd"cmTC_a20de.dir\\Debug\\vc143.pdb" /external:W3 /TP /errorReport:queue "C:\\cmake-4.2.1-windows-x86_64\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\AxArenda\\AxSystem\\client_app\\build\\CMakeFiles\\CMakeScratch\\TryCompile-l0om8s\\Debug\\cmTC_a20de.exe" /INCREMENTAL /ILK:"cmTC_a20de.dir\\Debug\\cmTC_a20de.ilk" /NOLOGO /LIBPATH:"C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\installed\\x64-windows\\debug\\lib" /LIBPATH:"C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\installed\\x64-windows\\debug\\lib\\manual-link" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\installed\\x64-windows\\debug\\lib\\*.lib" /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/╨Я╨╡╤В╤А/Desktop/AxArenda/AxSystem/client_app/build/CMakeFiles/CMakeScratch/TryCompile-l0om8s/Debug/cmTC_a20de.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/╨Я╨╡╤В╤А/Desktop/AxArenda/AxSystem/client_app/build/CMakeFiles/CMakeScratch/TryCompile-l0om8s/Debug/cmTC_a20de.lib" /MACHINE:X64  /machine:x64 cmTC_a20de.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_a20de.vcxproj -> C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\AxArenda\\AxSystem\\client_app\\build\\CMakeFiles\\CMakeScratch\\TryCompile-l0om8s\\Debug\\cmTC_a20de.exe
+        AppLocalFromInstalled:
+          pwsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\AxArenda\\AxSystem\\client_app\\build\\CMakeFiles\\CMakeScratch\\TryCompile-l0om8s\\Debug\\cmTC_a20de.exe" "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\L\\vcpkg\\installed\\x64-windows\\debug\\bin" "cmTC_a20de.dir\\Debug\\cmTC_a20de.tlog\\cmTC_a20de.write.1u.tlog" "cmTC_a20de.dir\\Debug\\vcpkg.applocal.log"
+        FinalizeBuildStatus:
+          ╨д╨░╨╣╨╗ "cmTC_a20de.dir\\Debug\\cmTC_a20de.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_a20de.dir\\Debug\\cmTC_a20de.tlog\\cmTC_a20de.lastbuildstate".
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "C:\\Users\\╨Я╨╡╤В╤А\\Desktop\\AxArenda\\AxSystem\\client_app\\build\\CMakeFiles\\CMakeScratch\\TryCompile-l0om8s\\cmTC_a20de.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        
+        ╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
+            ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
+            ╨Ю╤И╨╕╨▒╨╛╨║: 0
+        
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:03.29
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/cmake-4.2.1-windows-x86_64/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.44.35222.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+...

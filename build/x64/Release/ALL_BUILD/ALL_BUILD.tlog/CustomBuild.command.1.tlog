@@ -1,0 +1,10 @@
+^C:\USERS\ПЕТР\DESKTOP\AXARENDA\AXSYSTEM\CLIENT_APP\CMAKELISTS.TXT
+setlocal
+C:\cmake-4.2.1-windows-x86_64\bin\cmake.exe -SC:/Users/Петр/Desktop/AxArenda/AxSystem/client_app -BC:/Users/Петр/Desktop/AxArenda/AxSystem/client_app/build --check-stamp-file C:/Users/Петр/Desktop/AxArenda/AxSystem/client_app/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
